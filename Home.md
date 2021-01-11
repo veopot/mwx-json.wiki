@@ -467,7 +467,7 @@ author: {
 	start: "<ul>", 
 	end: "</ul>", 
 	token1: "<li>", 
-	token2="</li>"
+	token2:"</li>"
 }
 ```
 
