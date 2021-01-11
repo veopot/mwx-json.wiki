@@ -402,7 +402,7 @@ values - это блок, в который это все пихать
 "link_corrector": [    
 { "match" : "https://remanga.org/manga/", 
 "text" : "https://api.remanga.org/api/titles/" }   ], 
-
+```
 
 **get_string** - получение текстового значения (находящегося между token1 и token2) из документа
 
