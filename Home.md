@@ -464,10 +464,10 @@ author: {
 Результатом будет список всех элементов списка.
 ```json
 {
-	start: "<ul>", 
-	end: "</ul>", 
-	token1: "<li>", 
-	token2:"</li>"
+	"start": "<ul>", 
+	"end": "</ul>", 
+	"token1": "<li>", 
+	"token2":"</li>"
 }
 ```
 
