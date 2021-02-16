@@ -2,7 +2,6 @@
 https://drive.google.com/drive/folders/1hGODDb3OlHzAL7jqJbCW01ThdKKgbV9L
 # Как устроен парсер для MangaWatcherX
 
-
 # 1) Поля заголовка парсера
 
 
