@@ -16,6 +16,8 @@ https://drive.google.com/drive/folders/1hGODDb3OlHzAL7jqJbCW01ThdKKgbV9L
 * `language [string]` - код языка сайта **ISO 639-1** http://en.wikipedia.org/wiki/ISO_639-1,
 * `chapters_order [bool]` - порядок сортировки глав на странице (true - 1,2,3  false: 501,500,499...), по умолчанию `true`
 * `time_invalidate [long]` - **[не используется]**.
+
+
 * `encoding string]` - указывает какую кадировку использует сайт это чаше всего utf-8 или Windows-1251.
 * `catalog_link [string]` - ссылка на файл каталога манг в формате protobuf,
    можно использовать и в формате sqlite ток для этого добавте  если хотяте 
@@ -25,7 +27,8 @@ https://drive.google.com/drive/folders/1hGODDb3OlHzAL7jqJbCW01ThdKKgbV9L
 добавлено начиная с версии 3.1.4.12;
 * `icon_link [string]` - ссылка на иконку парсера ,
 * `"author": {"name": "Кто делает парсер","email": "Адрес для связи "},`
-
+* `old_ids": [string]` - Перенести мангу с одного  `id` на новый  `id ` доступно В версии 3.1.4.14 и выше !
+* `old_sites": [string]` - Исправить ссылки на мангу  если сайт изменил адрес ! доступно В версии 3.1.4.14 и выше !
 
 # 2)  Онлайн поиск по сайту  по ключевому слову 
 
