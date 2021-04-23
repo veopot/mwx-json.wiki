@@ -1,8 +1,11 @@
 
-  Название парсера	ID парсера	Установок	Использований`
- `Acomics	50030	`
- `Allhentai	1616	`
- `Animestory	4864	`
+ Название парсера  |	Старый ID парсера	| Новый ID парсера |
+  Parser name      |	Old ID of the parser	| New parser ID    |
+
+
+ `Acomics            |	50030	`
+ `Allhentai          |	1616	`
+ `Animestory           |     4864	`
  `Batoto  	13056		`
  `Centraldemangas	`
  `Com-x	        41003	`
