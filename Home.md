@@ -235,6 +235,8 @@ values - это блок, в который это все пихать;
 
 * `add_genre   [get_string]` - добавляем все жанры по одному,
 * `add_genres  [get_array]` - добавляем жанры списком,
+* `add_tag   [get_string]` - добавляем все Тэги по одному,
+* `add_tags  [get_array]` - добавляем Тэги списком,
 * `"content_type": {"default": "light_novels"},` - указать если вы хотите чтоб читалка переключилась на чтения книг fb2,epub,txt
 * `add_chapter [add_href]` - создаем список глав манги.
 
