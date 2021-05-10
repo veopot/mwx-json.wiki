@@ -6,7 +6,7 @@
 |comixbook|47000|30417|
 |desu|66348|30402|
 |funmanga|50003|30422|
-|hentaichan||30432|
+|hentaichan|30333|30432|
 |manga24|256|30004|
 |mangabat||40223|
 |mangabook||40219|
@@ -22,7 +22,7 @@
 |mangakatana||40226|
 |manganelo|21859|40161|
 |mangani||40239|
-|mangaonlinebiz||30442|
+|mangaonlinebiz|40136|30442|
 |mangapanda|528|30426|
 |mangapark|532|30410|
 |mangapoisk||40228|
