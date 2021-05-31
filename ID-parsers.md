@@ -20,7 +20,7 @@
 |mangahub|40134|30414|
 |mangahub|19001|30414|
 |mangakatana||40226|
-|manganelo|21859|40161|
+|MangaNato(manganelo)|21859|40161|
 |mangani||40239|
 |mangaonlinebiz|40136|30442|
 |mangapanda|528|30426|
