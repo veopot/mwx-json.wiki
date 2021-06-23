@@ -40,3 +40,4 @@
 |RawDevart||30459|
 |Com-X.life|41003|30462|
 |KomikStation|41258|30466|
+|Manga Raw Club| |30469|
