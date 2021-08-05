@@ -42,7 +42,7 @@
 |KomikStation|41258|30466|
 |Manga Raw Club| |30469|
 |ReadM| |30472|
-|Submanga| |30474|
+|Submanga|50020|30474|
 
 
 Если вы создали парсер для приложения MangaWatcherx
