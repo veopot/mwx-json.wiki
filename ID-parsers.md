@@ -43,6 +43,7 @@
 |Manga Raw Club| |30469|
 |ReadM| |30472|
 |Submanga|50020|30474|
+|nhentai|40010|30479|
 
 
 Если вы создали парсер для приложения MangaWatcherx
