@@ -243,21 +243,20 @@ values - это блок, в который это все пихать;
 * `add_tags  [get_array]` - добавляем Тэги списком,
 * `"content_type": {"default": "light_novels"},` - указать если вы хотите чтоб читалка переключилась на чтения книг fb2,epub,txt
 * `add_chapter [add_href]` - создаем список глав манги.
-**! Начиная с версии 3.1.5.17 в add_chapter добавлено
-Добавлено - Парсеры - [manga_complete] - [add_chapter] - [lang] - тип [get_string],
+** !Начиная с версии 3.1.5.17 в add_chapter добавлено
+Добавлено - Парсеры -[manga_complete]-[add_chapter]-[lang]-тип [get_string],
 позволяет определить язык главы (выполняется после [link] и до [title]), 
 вернет две строки короткую форму и форму после replace;
 
 -добавлены переменные
-
 %%chapter_lang%% - короткая форма и 
 %%chapter_lang_replace%% - после replace;
 
+Пример как это работает 
+https://github.com/veopot/mwx-json/blob/main/parsers/mangadex.json
+
 Добавлено в само приложение Manga Watcher X - Манга - Список глав - фильтрация по языкам глав с сохранением состояния,
 если язык не определен, то фильтрация недоступна;
-
-
-
 
 `
 "manga_complete":[
