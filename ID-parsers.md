@@ -47,6 +47,7 @@
 |MLate||40118|
 |WEBTOON|48000|40119|
 |Comicastle||40121|
+|RuRanobe|40152||
 
 
 Если вы создали парсер для приложения MangaWatcherx
