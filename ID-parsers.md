@@ -48,6 +48,8 @@
 |WEBTOON|48000|40119|
 |Comicastle||40121|
 |RuRanobe|40152||
+|Flame Scans||80001|
+|Rawkuma||40128|
 
 
 Если вы создали парсер для приложения MangaWatcherx
