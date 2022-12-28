@@ -50,7 +50,7 @@
 |RuRanobe|40152||
 |Flame Scans||80001|
 |Rawkuma||40128|
-|WeLoveManga||40131|
+|WeLoveManga||41131|
 
 
 Если вы создали парсер для приложения MangaWatcherx
