@@ -13,7 +13,7 @@ https://drive.google.com/drive/folders/1hGODDb3OlHzAL7jqJbCW01ThdKKgbV9L
 * `public_link [string]` - ссылка на каталог манг сайта (для пользователя)можно просто указать адрес сайта сайт,
 * `folder [string]` - название каталога для где будут храниться манги **[обязательно]**,
 * `name [string]` - короткое название **[не обязательно]**,
-* `language [string]` - код языка сайта **ISO 639-1** http://en.wikipedia.org/wiki/ISO_639-1,
+* `language [string]` - код языка сайта **ISO 639-1** https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes,
 * `chapters_order [bool]` - порядок сортировки глав на странице (true - 1,2,3  false: 501,500,499...), по умолчанию `true`
 * `time_invalidate [long]` - **[не используется]**.
 
