@@ -51,6 +51,7 @@
 |Flame Scans||80001|
 |Rawkuma||40128|
 |WeLoveManga||41131|
+|MangaTube|20992|41133|
 
 
 Если вы создали парсер для приложения MangaWatcherx
