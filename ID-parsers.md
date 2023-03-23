@@ -49,6 +49,7 @@
 |Comicastle||40121|
 |RuRanobe|40152||
 |Flame Scans||80001|
+|Flame Scans FR||80002|
 |Rawkuma||40128|
 |WeLoveManga||41131|
 |MangaTube|20992|41133|
