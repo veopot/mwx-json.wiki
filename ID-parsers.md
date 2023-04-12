@@ -53,6 +53,10 @@
 |Rawkuma||40128|
 |WeLoveManga||41131|
 |MangaTube|20992|41133|
+|包子漫畫||41135|
+|Flibusta (Книги)||70201|
+|EroLate||4131|
+
 
 
 Если вы создали парсер для приложения MangaWatcherx
