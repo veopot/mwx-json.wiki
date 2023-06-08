@@ -584,7 +584,15 @@ author: {
 },
 ```
 
+**Начиная с Версии 3.1.6.1**
+- Добавлено - теперь Referer всегда задается для ссылок без него 
 
+(если он есть в [manga_complete].[headers]);
+
+
+
+Берутся все заголовки из [manga_complete].[add_chapter].[headers]
+Если нету [manga_complete].[add_chapter].[headers], то берется [manga_complete].[headers]
 
 
 -------------------
