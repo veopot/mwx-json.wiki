@@ -40,7 +40,7 @@
 |RawDevart||30459|
 |Com-X.life|41003|30462|
 |KomikStation|41258|30466|
-|Manga Raw Club| |30469|
+|Manga Geko(Manga Raw Club)| |30469|
 |ReadM| |30472|
 |Submanga|50020|30474|
 |nhentai|40010|30479|
