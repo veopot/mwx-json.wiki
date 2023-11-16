@@ -58,7 +58,9 @@
 |EroLate||4131|
 |kissmanga|30210|20210|
 |YaoiLib||1468|
-
+|YaoiPoisk||5512|
+|YaoiHub||2064|
+|Mangahub_CC||46547|
 
 
 Если вы создали парсер для приложения MangaWatcherx
