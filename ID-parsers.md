@@ -64,6 +64,7 @@
 |Senkuro||65216|
 |YaoiScan||4213|
 |Ranobe.me||40257|
+|SeiManga||3075|
 
 
 Если вы создали парсер для приложения MangaWatcherx
