@@ -515,11 +515,11 @@ https://github.com/veopot/mwx-json/blob/main/parsers/mangadex.json
 
 
 
-"path" -> "/related/17250-so-what-glava-0.html"
-"host" -> "https://hentai-chan.pro"
-"page" -> "17250-so-what-glava-0.html"
-"url" -> "https://hentai-chan.pro//related/17250-so-what-glava-0.html?offset=150"
-"pagename" -> "17250-so-what-glava-0"
+"path" -> "/related/17250-so-what-glava-0.html" 
+"host" -> "https://hentai-chan.pro" 
+"page" -> "17250-so-what-glava-0.html" 
+"url" -> "https://hentai-chan.pro//related/17250-so-what-glava-0.html?offset=150" 
+"pagename" -> "17250-so-what-glava-0" 
 
 
 Пример  сслыка на мангу 
@@ -527,7 +527,7 @@ https://hentai-chan.pro//related/17250-so-what-glava-0.html?offset=150
 
 Пример 1:
 
-"replace" : {"prefix": "%%host%%%%path%%" }
+"replace" : {"prefix": "%%host%%%%path%%" } 
 вот так без косой
 
 Пример 2:
