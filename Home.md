@@ -483,6 +483,7 @@ https://github.com/veopot/mwx-json/blob/main/parsers/mangadex.json
 * `sufix  [string]` - текст вставляемый после результата.
 
 
+
 ***Пример***
 ```json
 "replace" : { 
@@ -509,6 +510,33 @@ https://github.com/veopot/mwx-json/blob/main/parsers/mangadex.json
 { "match" : "https://remanga.org/manga/", 
 "text" : "https://api.remanga.org/api/titles/" }   ], 
 ```
+
+### Mangawatcherx Поддерживает такие переменные в парсере
+
+
+
+"path" -> "/related/17250-so-what-glava-0.html"
+"host" -> "https://hentai-chan.pro"
+"page" -> "17250-so-what-glava-0.html"
+"url" -> "https://hentai-chan.pro//related/17250-so-what-glava-0.html?offset=150"
+"pagename" -> "17250-so-what-glava-0"
+
+
+Пример  сслыка на мангу 
+https://hentai-chan.pro//related/17250-so-what-glava-0.html?offset=150
+
+Пример 1:
+
+"replace" : {"prefix": "%%host%%%%path%%" }
+вот так без косой
+
+Пример 2:
+"replace":[
+ {"prefix": "http://site.ru"},
+  {"sufix": "%%path%%/"},
+       { "match": "/pages", "text": "/" },
+        { "match": "/v3/chapters/", "text": "/" }
+   ]
 
 **get_string** - получение текстового значения (находящегося между token1 и token2) из документа
 
