@@ -482,6 +482,9 @@ https://github.com/veopot/mwx-json/blob/main/parsers/mangadex.json
 * `prefix [string]` - текст вставляемый перед результатом,
 * `sufix  [string]` - текст вставляемый после результата.
 
+ Начиная с Версия 3.1.6.9 
+* `clear_html  [bool]` - очистка тегов html.
+* `clear_escape  [bool]` - преобразование escape-последовательностей.
 
 
 ***Пример***
