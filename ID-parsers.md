@@ -29,7 +29,7 @@
 |mangatown|40125|30447|
 |mintmanga|65884|30007|
 |nettruyen||40164|
-|rbgmanga||40155|
+|ReManga(rbgmanga)||40155|
 |readmanga|1280|30006|
 |readmangatoday|65702|30419|
 |rulate||40117|
